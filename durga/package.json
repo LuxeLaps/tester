@@ -1,0 +1,26 @@
+{
+  "name": "durga",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Durga-ojha/durga.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Durga-ojha/durga/issues"
+  },
+  "homepage": "https://github.com/Durga-ojha/durga#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.11"
+  }
+}
